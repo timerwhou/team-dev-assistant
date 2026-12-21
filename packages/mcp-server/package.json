@@ -12,20 +12,20 @@
     "test": "node --import tsx --test test/*.test.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/node": "^2.1.2",
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/node": "^2.1.3",
+    "@modelcontextprotocol/server": "^2.6.0",
     "@olaservo/ext-skills": "^0.16.0",
     "@tda/core": "workspace:*",
     "@tda/skills": "workspace:*",
-    "@telemetry-dev/mcp": "^0.3.0",
-    "@telemetry-dev/sdk": "^0.2.7",
-    "jose": "^6.2.17",
+    "@telemetry-dev/mcp": "^0.3.6",
+    "@telemetry-dev/sdk": "^0.2.13",
+    "jose": "^6.3.1",
     "zod": "^4.6.7",
     "@tda/a2a": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "license": "MIT",
