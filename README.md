@@ -1,3 +1,5 @@
+[Moved to Sker](https://github.com/ai-timer/sker/)
+-----
 # Team Dev Assistant
 
 [![CI](https://github.com/timerwhou/team-dev-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/timerwhou/team-dev-assistant/actions/workflows/ci.yml)
